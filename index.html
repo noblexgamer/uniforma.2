@@ -1,0 +1,1972 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uniforma.2 | Remeras, Tazas y Gorras Personalizadas</title>
+    
+    <!-- Meta SEO & OpenGraph -->
+    <meta name="description" content="Personalizamos remeras de algodón, camisetas deportivas, tazas de cerámica y gorras con diseños únicos. Ventas por menor y mayor con envíos a todo el país.">
+    <meta property="og:title" content="Uniforma.2 - Diseños y Estampados Personalizados">
+    <meta property="og:description" content="Personalizá tus remeras, tazas y gorras con la mejor calidad. ¡Pedí tu presupuesto por WhatsApp!">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0b0f19">
+
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Iconos FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* ================= VARIABLES Y RESET ================= */
+        :root {
+            --primary: #00bfff;
+            --primary-dark: #0099cc;
+            --primary-glow: rgba(0, 191, 255, 0.35);
+            --whatsapp: #25D366;
+            --whatsapp-dark: #1ea952;
+            --whatsapp-glow: rgba(37, 211, 102, 0.4);
+            --bg-dark: #0b0f19;
+            --bg-card: #111827;
+            --bg-light: #f8fafc;
+            --bg-white: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --text-white: #ffffff;
+            --border-light: #e2e8f0;
+            --radius-lg: 20px;
+            --radius-md: 12px;
+            --radius-sm: 8px;
+            --shadow-sm: 0 4px 6px -1px rgba(0,0,0,0.05);
+            --shadow-md: 0 10px 25px -5px rgba(0,0,0,0.1);
+            --shadow-lg: 0 20px 35px -10px rgba(0,0,0,0.15);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* ================= UTILIDADES ================= */
+        .container {
+            width: 90%;
+            max-width: 1240px;
+            margin: 0 auto;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px auto;
+        }
+
+        .badge-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(0, 191, 255, 0.1);
+            color: var(--primary);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(0, 191, 255, 0.25);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--text-main);
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 15px;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            box-shadow: 0 8px 20px var(--primary-glow);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px var(--primary-glow);
+        }
+
+        .btn-whatsapp {
+            background: var(--whatsapp);
+            color: #fff;
+            box-shadow: 0 8px 20px var(--whatsapp-glow);
+        }
+
+        .btn-whatsapp:hover {
+            background: var(--whatsapp-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px var(--whatsapp-glow);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: #fff;
+            border: 2px solid rgba(255,255,255,0.4);
+        }
+
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: #fff;
+            transform: translateY(-3px);
+        }
+
+        /* ================= HEADER & NAV ================= */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(11, 15, 25, 0.88);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 26px;
+            font-weight: 800;
+            color: #fff;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            color: var(--primary);
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0%;
+            height: 2px;
+            background: var(--primary);
+            transition: var(--transition);
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 24px;
+        }
+
+        /* ================= HERO SECTION ================= */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, rgba(11,15,25,0.92) 0%, rgba(11,15,25,0.75) 100%),
+                        url("https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1920&q=80");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            padding-top: 100px;
+            position: relative;
+            color: #fff;
+        }
+
+        .hero-content {
+            max-width: 780px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(0, 191, 255, 0.15);
+            border: 1px solid rgba(0, 191, 255, 0.4);
+            padding: 8px 20px;
+            border-radius: 50px;
+            color: var(--primary);
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-title {
+            font-size: 3.8rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+        }
+
+        .hero-title span {
+            background: linear-gradient(90deg, #00bfff, #38bdf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-description {
+            font-size: 1.25rem;
+            color: #cbd5e1;
+            margin-bottom: 40px;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            max-width: 680px;
+            margin: 0 auto;
+        }
+
+        .stat-item h4 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+
+        .stat-item p {
+            font-size: 13px;
+            color: #94a3b8;
+            font-weight: 500;
+        }
+
+        /* ================= COTIZADOR INTERACTIVO ================= */
+        .cotizador-section {
+            background: #fff;
+            position: relative;
+            z-index: 10;
+            margin-top: -60px;
+            border-radius: var(--radius-lg);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+            padding: 50px 40px;
+            border: 1px solid var(--border-light);
+        }
+
+        .cotizador-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 24px;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-group label {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .form-group label i {
+            color: var(--primary);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 14px 16px;
+            border-radius: var(--radius-sm);
+            border: 1.5px solid var(--border-light);
+            background: #f8fafc;
+            font-size: 14px;
+            color: var(--text-main);
+            font-weight: 500;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            border-color: var(--primary);
+            background: #fff;
+            box-shadow: 0 0 0 4px var(--primary-glow);
+        }
+
+        .cotizador-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #f1f5f9;
+            padding: 20px 30px;
+            border-radius: var(--radius-md);
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .cotizador-summary {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .cotizador-summary .badge {
+            background: #dcfce7;
+            color: #15803d;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 50px;
+        }
+
+        .cotizador-summary p {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        /* ================= CATÁLOGO DE PRODUCTOS ================= */
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: var(--bg-white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: rgba(0, 191, 255, 0.4);
+        }
+
+        .product-image-wrap {
+            position: relative;
+            width: 100%;
+            height: 290px;
+            overflow: hidden;
+            background: #e2e8f0;
+        }
+
+        .product-image-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .product-card:hover .product-image-wrap img {
+            transform: scale(1.08);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(11, 15, 25, 0.85);
+            color: #fff;
+            backdrop-filter: blur(8px);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 5px 12px;
+            border-radius: 50px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .product-info {
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            justify-content: space-between;
+        }
+
+        .product-info h3 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--text-main);
+        }
+
+        .product-info p {
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-bottom: 18px;
+            line-height: 1.6;
+        }
+
+        .product-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 20px;
+        }
+
+        .product-tags span {
+            background: #f1f5f9;
+            color: #475569;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+
+        /* ================= CÓMO TRABAJAMOS ================= */
+        .process-section {
+            background: var(--bg-dark);
+            color: #fff;
+            position: relative;
+        }
+
+        .process-section .section-title {
+            color: #fff;
+        }
+
+        .process-section .section-subtitle {
+            color: #94a3b8;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 30px;
+            position: relative;
+        }
+
+        .process-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: var(--radius-lg);
+            padding: 35px 25px;
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .process-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary);
+            box-shadow: 0 15px 30px -10px var(--primary-glow);
+        }
+
+        .process-step {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 32px;
+            height: 32px;
+            background: var(--primary);
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 14px;
+            box-shadow: 0 4px 10px var(--primary-glow);
+        }
+
+        .process-icon {
+            width: 70px;
+            height: 70px;
+            margin: 15px auto 20px auto;
+            background: rgba(0, 191, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: var(--primary);
+        }
+
+        .process-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .process-card p {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* ================= GALERÍA DE TRABAJOS REALIZADOS ================= */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            height: 320px;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(11,15,25,0.9) 0%, rgba(11,15,25,0.2) 60%, transparent 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 20px;
+            opacity: 0;
+            transition: var(--transition);
+            color: #fff;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay h4 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .gallery-overlay span {
+            font-size: 12px;
+            color: var(--primary);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* ================= MODAL LIGHTBOX ================= */
+        .lightbox-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(11, 15, 25, 0.95);
+            z-index: 2000;
+            backdrop-filter: blur(10px);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .lightbox-modal.show {
+            display: flex;
+            opacity: 1;
+        }
+
+        .lightbox-content {
+            max-width: 800px;
+            width: 100%;
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.1);
+            position: relative;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+            animation: zoomIn 0.3s ease;
+        }
+
+        @keyframes zoomIn {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .lightbox-img-wrap {
+            max-height: 520px;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            background: #000;
+        }
+
+        .lightbox-img-wrap img {
+            width: 100%;
+            height: auto;
+            max-height: 520px;
+            object-fit: contain;
+        }
+
+        .lightbox-details {
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+            background: var(--bg-card);
+        }
+
+        .lightbox-details h3 {
+            color: #fff;
+            font-size: 18px;
+        }
+
+        .lightbox-details p {
+            color: #94a3b8;
+            font-size: 13px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 40px;
+            height: 40px;
+            background: rgba(0,0,0,0.6);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 18px;
+            transition: var(--transition);
+            z-index: 10;
+        }
+
+        .lightbox-close:hover {
+            background: #ef4444;
+            transform: scale(1.1);
+        }
+
+        /* ================= BENEFICIOS ================= */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .benefit-card {
+            background: #fff;
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            padding: 40px 30px;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary);
+        }
+
+        .benefit-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(0, 191, 255, 0.1);
+            color: var(--primary);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            margin-bottom: 24px;
+        }
+
+        .benefit-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .benefit-card p {
+            color: var(--text-muted);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* ================= PAGOS Y ENVÍOS ================= */
+        .payments-section {
+            background: #fff;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .payments-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .payment-box {
+            background: #f8fafc;
+            border: 1.5px solid var(--border-light);
+            border-radius: var(--radius-md);
+            padding: 30px 20px;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .payment-box:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            background: #fff;
+            box-shadow: var(--shadow-md);
+        }
+
+        .payment-box i {
+            font-size: 38px;
+            color: var(--primary);
+            margin-bottom: 18px;
+        }
+
+        .payment-box h3 {
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+        }
+
+        .payment-box p {
+            color: var(--text-muted);
+            font-size: 13px;
+        }
+
+        /* ================= PREGUNTAS FRECUENTES (FAQ) ================= */
+        .faq-section {
+            background: #f8fafc;
+        }
+
+        .faq-accordion {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .faq-item {
+            background: #fff;
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .faq-question {
+            padding: 20px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            user-select: none;
+            color: var(--text-main);
+        }
+
+        .faq-question i {
+            color: var(--primary);
+            transition: transform 0.3s ease;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease, padding 0.35s ease;
+            background: #fafbfc;
+            color: var(--text-muted);
+            font-size: 14px;
+            line-height: 1.7;
+            padding: 0 24px;
+        }
+
+        .faq-item.active {
+            border-color: var(--primary);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 250px;
+            padding: 16px 24px 20px 24px;
+        }
+
+        /* ================= FOOTER ================= */
+        footer {
+            background: var(--bg-dark);
+            color: #fff;
+            padding: 80px 0 30px 0;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand h3 {
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .footer-brand h3 span {
+            color: var(--primary);
+        }
+
+        .footer-brand p {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.7;
+            max-width: 320px;
+            margin-bottom: 20px;
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background: var(--primary);
+            color: #fff;
+            transform: translateY(-3px);
+        }
+
+        .footer-col h4 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #fff;
+            position: relative;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-links a {
+            color: #94a3b8;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+
+        .footer-contact li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            color: #94a3b8;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .footer-contact i {
+            color: var(--primary);
+            margin-top: 4px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.06);
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        /* ================= BOTÓN FLOTANTE WHATSAPP ================= */
+        .whatsapp-float-wrap {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .whatsapp-tooltip {
+            background: #fff;
+            color: var(--text-main);
+            padding: 10px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border-light);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            animation: bounce 2s infinite ease-in-out;
+            cursor: pointer;
+        }
+
+        .whatsapp-tooltip span {
+            color: var(--whatsapp);
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .whatsapp-btn {
+            width: 60px;
+            height: 60px;
+            background: var(--whatsapp);
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            box-shadow: 0 10px 25px var(--whatsapp-glow);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+            background: var(--whatsapp-dark);
+        }
+
+        .whatsapp-btn::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 50%;
+            border: 2px solid var(--whatsapp);
+            animation: pulseWave 2s infinite;
+        }
+
+        @keyframes pulseWave {
+            0% { transform: scale(1); opacity: 0.8; }
+            100% { transform: scale(1.35); opacity: 0; }
+        }
+
+        /* ================= RESPONSIVE DESIGN ================= */
+        @media (max-width: 992px) {
+            .hero-title {
+                font-size: 3rem;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: block;
+            }
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background: #0b0f19;
+                flex-direction: column;
+                justify-content: center;
+                gap: 25px;
+                transition: var(--transition);
+                padding: 40px;
+            }
+            .nav-menu.open {
+                left: 0;
+            }
+            .nav-menu a {
+                font-size: 20px;
+            }
+            .nav-actions .btn {
+                display: none;
+            }
+            .hero {
+                min-height: auto;
+                padding: 140px 0 80px 0;
+            }
+            .hero-title {
+                font-size: 2.3rem;
+            }
+            .hero-description {
+                font-size: 1rem;
+            }
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+            .cotizador-section {
+                padding: 30px 20px;
+                margin-top: -30px;
+            }
+            .cotizador-footer {
+                flex-direction: column;
+                align-items: stretch;
+                text-align: center;
+            }
+            .cotizador-summary {
+                justify-content: center;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            .whatsapp-tooltip {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ================= HEADER / NAVEGACIÓN ================= -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                Uniforma<span>.2</span>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#cotizador">Presupuestar</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#proceso">Cómo Pedir</a></li>
+                <li><a href="#trabajos">Trabajos</a></li>
+                <li><a href="#beneficios">Nosotros</a></li>
+                <li><a href="#faq">Preguntas</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="https://wa.me/5493447453200?text=Hola%20Uniforma.2,%20quiero%20hacer%20una%20consulta." target="_blank" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+                <button class="hamburger" id="menuToggle" aria-label="Abrir menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i> Diseños & Estampados Exclusivos
+                </div>
+                <h1 class="hero-title">
+                    Tus ideas estampadas con la <span>máxima calidad</span>
+                </h1>
+                <p class="hero-description">
+                    Personalizamos remeras de algodón, camisetas deportivas, tazas mágicas y gorras con tus fotos, frases o logos. Ventas por menor y mayoristas para eventos, empresas y equipos.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#catalogo" class="btn btn-primary">
+                        <i class="fa-solid fa-shirt"></i> Ver Catálogo
+                    </a>
+                    <a href="#cotizador" class="btn btn-outline">
+                        <i class="fa-solid fa-calculator"></i> Calcular Presupuesto
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h4>+500</h4>
+                        <p>Diseños Entregados</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>100%</h4>
+                        <p>Calidad Garantizada</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>Envíos</h4>
+                        <p>A Todo el País</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= COTIZADOR INTERACTIVO ================= -->
+    <div class="container">
+        <section class="cotizador-section" id="cotizador">
+            <div class="section-header" style="margin-bottom: 35px;">
+                <span class="badge-tag"><i class="fa-solid fa-bolt"></i> Cotizador Express</span>
+                <h2 style="font-size: 1.8rem; font-weight: 800; margin-bottom: 8px;">Armá tu pedido y pedí presupuesto al instante</h2>
+                <p style="color: var(--text-muted); font-size: 14px;">Completá los datos y te enviamos la cotización exacta directamente a tu WhatsApp.</p>
+            </div>
+
+            <div class="cotizador-grid">
+                <div class="form-group">
+                    <label for="prodSelect"><i class="fa-solid fa-tag"></i> 1. Tipo de Producto</label>
+                    <select id="prodSelect" class="form-control">
+                        <option value="Remera de Algodón Personalizada">👕 Remera de Algodón</option>
+                        <option value="Remera Deportiva / Camiseta">⚽ Remera Deportiva (Dry-Fit)</option>
+                        <option value="Taza Personalizada / Sublimada">☕ Taza de Cerámica</option>
+                        <option value="Gorra Trucker / Estampada">🧢 Gorra Trucker</option>
+                        <option value="Combo Varios Productos">🎁 Combo / Varios Artículos</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="cantSelect"><i class="fa-solid fa-layer-group"></i> 2. Cantidad</label>
+                    <select id="cantSelect" class="form-control">
+                        <option value="1 unidad">1 Unidad (Personalizado único)</option>
+                        <option value="2 a 5 unidades">2 a 5 Unidades</option>
+                        <option value="6 a 12 unidades">6 a 12 Unidades (Descuento)</option>
+                        <option value="13 a 30 unidades">13 a 30 Unidades (Equipo / Empresa)</option>
+                        <option value="+30 unidades (Mayorista)">+30 Unidades (Precio Mayorista)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="tipoEstampado"><i class="fa-solid fa-palette"></i> 3. Tipo de Diseño</label>
+                    <select id="tipoEstampado" class="form-control">
+                        <option value="Sublimación Full Color / Fotos">Sublimación Full Color / Fotos</option>
+                        <option value="Estampado DTF / Vinilo Textil">Estampado DTF / Vinilo Textil</option>
+                        <option value="Logo Frente y Espalda">Logo Frente y Espalda</option>
+                        <option value="Tengo mi diseño listo en imagen">Tengo mi diseño / logo listo</option>
+                        <option value="Necesito que me ayuden a diseñarlo">Necesito que me ayuden a crearlo</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="detalleInput"><i class="fa-solid fa-pen"></i> 4. Detalle o Frase (Opcional)</label>
+                    <input type="text" id="detalleInput" class="form-control" placeholder="Ej: Talle L, color negro con logo">
+                </div>
+            </div>
+
+            <div class="cotizador-footer">
+                <div class="cotizador-summary">
+                    <span class="badge"><i class="fa-solid fa-check-circle"></i> Asesoramiento sin cargo</span>
+                    <p>Atención directa por WhatsApp en minutos.</p>
+                </div>
+                <button type="button" id="btnCotizarWA" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Solicitar Cotización por WhatsApp
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <!-- ================= CATÁLOGO DE PRODUCTOS ================= -->
+    <section class="section-padding" id="catalogo">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-tag"><i class="fa-solid fa-boxes-stacked"></i> Catálogo Completo</span>
+                <h2 class="section-title">Nuestros Productos Estrella</h2>
+                <p class="section-subtitle">Materiales de alta durabilidad, estampados que no se borran con los lavados y acabados de primera calidad.</p>
+            </div>
+
+            <div class="catalog-grid">
+                <!-- Tarjeta 1: Remeras -->
+                <div class="product-card" id="remeras">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">🔥 Más Vendido</span>
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80" alt="Remeras Personalizadas estampadas">
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Remeras de Algodón</h3>
+                            <p>Remeras suaves 100% algodón o spum con estampados resistentes en DTF o vinilo. Ideales para uso diario o regalos.</p>
+                            <div class="product-tags">
+                                <span>Algodón Premium</span>
+                                <span>Talles S al XXL</span>
+                                <span>Sin mínimo</span>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/5493447453200?text=Hola%20Uniforma.2!%20Quiero%20consultar%20por%20las%20Remeras%20de%20Algodón." target="_blank" class="btn btn-whatsapp">
+                            <i class="fa-brands fa-whatsapp"></i> Consultar por Remeras
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2: Deportivas -->
+                <div class="product-card" id="deportivas">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">⚽ Equipos & Torneos</span>
+                        <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=900&q=80" alt="Remeras Deportivas">
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Indumentaria Deportiva</h3>
+                            <p>Confeccionadas en tela set de poliéster / Dry-Fit respirable. Diseños personalizados con escudos, sponsors, nombres y números.</p>
+                            <div class="product-tags">
+                                <span>Dry-Fit Respirable</span>
+                                <span>Sublimación Total</span>
+                                <span>Clubes y Equipos</span>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/5493447453200?text=Hola%20Uniforma.2!%20Quiero%20consultar%20por%20Indumentaria%20Deportiva%20para%20equipos." target="_blank" class="btn btn-whatsapp">
+                            <i class="fa-brands fa-whatsapp"></i> Consultar Deportivas
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3: Tazas -->
+                <div class="product-card" id="tazas">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">☕ Regalo Ideal</span>
+                        <img src="https://i.postimg.cc/jWcVvfcW/Chat-GPT-Image-24-jul-2026-22-36-16.png" alt="Tazas Personalizadas y Sublimadas">
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Tazas Personalizadas</h3>
+                            <p>Tazas de cerámica importada y tazas mágicas sublimadas en alta definición con fotos familiares, fechas especiales o frases.</p>
+                            <div class="product-tags">
+                                <span>Aptas Microondas</span>
+                                <span>Colores Vivos HD</span>
+                                <span>Cerámica Importada</span>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/5493447453200?text=Hola%20Uniforma.2!%20Quiero%20consultar%20por%20las%20Tazas%20Personalizadas." target="_blank" class="btn btn-whatsapp">
+                            <i class="fa-brands fa-whatsapp"></i> Consultar por Tazas
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 4: Gorras -->
+                <div class="product-card" id="gorras">
+                    <div class="product-image-wrap">
+                        <span class="product-badge">🧢 Estilo Urbano</span>
+                        <img src="https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=900&q=80" alt="Gorras Trucker Personalizadas">
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <h3>Gorras Trucker & Urbanas</h3>
+                            <p>Gorras con frente acolchado y red respirable, regulables con broche plástico. Estampadas con tu logo, marca o diseño favorito.</p>
+                            <div class="product-tags">
+                                <span>Broche Regulable</span>
+                                <span>Varios Colores</span>
+                                <span>DTF / Vinilo</span>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/5493447453200?text=Hola%20Uniforma.2!%20Quiero%20consultar%20por%20las%20Gorras%20Personalizadas." target="_blank" class="btn btn-whatsapp">
+                            <i class="fa-brands fa-whatsapp"></i> Consultar por Gorras
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CÓMO TRABAJAMOS (PASO A PASO) ================= -->
+    <section class="section-padding process-section" id="proceso">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-tag" style="background: rgba(0,191,255,0.2);"><i class="fa-solid fa-list-check"></i> Paso a Paso</span>
+                <h2 class="section-title">¿Cómo hacer tu pedido?</h2>
+                <p class="section-subtitle">Es súper fácil y rápido. Te acompañamos desde tu primera idea hasta la entrega.</p>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-card">
+                    <span class="process-step">1</span>
+                    <div class="process-icon">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <h3>1. Envianos tu Idea</h3>
+                    <p>Escribinos por WhatsApp con tu diseño, foto, logo o contanos qué tenés en mente.</p>
+                </div>
+
+                <div class="process-card">
+                    <span class="process-step">2</span>
+                    <div class="process-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3>2. Muestra Digital</h3>
+                    <p>Te enviamos una previsualización de cómo va a quedar tu producto para que des el OK.</p>
+                </div>
+
+                <div class="process-card">
+                    <span class="process-step">3</span>
+                    <div class="process-icon">
+                        <i class="fa-solid fa-industry"></i>
+                    </div>
+                    <h3>3. Producción</h3>
+                    <p>Estampamos tu pedido con los mejores insumos, asegurando colores vivos y durabilidad.</p>
+                </div>
+
+                <div class="process-card">
+                    <span class="process-step">4</span>
+                    <div class="process-icon">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3>4. Entrega / Envío</h3>
+                    <p>Retirás tu pedido coordinado o te lo enviamos directamente a tu domicilio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= GALERÍA DE TRABAJOS REALIZADOS ================= -->
+    <section class="section-padding" id="trabajos">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-tag"><i class="fa-solid fa-camera"></i> Galería de Fotos</span>
+                <h2 class="section-title">Trabajos Realizados</h2>
+                <p class="section-subtitle">Mirá algunos de los cientos de productos personalizados que ya entregamos a clientes felices.</p>
+            </div>
+
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Foto 1 -->
+                <div class="gallery-item" data-category="remeras" data-title="Remera Personalizada">
+                    <img src="https://i.postimg.cc/YLFk81VX/Whats-App-Image-2026-07-18-at-11-44-15-PM.jpg" alt="Trabajo realizado en remera" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Remera Personalizada</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 2 -->
+                <div class="gallery-item" data-category="remeras" data-title="Diseño Estampado Exclusivo">
+                    <img src="https://i.postimg.cc/7594BPs5/Whats-App-Image-2026-07-18-at-11-48-13-PM.jpg" alt="Trabajo realizado estampado" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Estampado Exclusivo</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 3 -->
+                <div class="gallery-item" data-category="remeras" data-title="Remera Deportiva / Torneo">
+                    <img src="https://i.postimg.cc/TLLXYVRP/Whats-App-Image-2026-07-18-at-11-47-44-PM.jpg" alt="Trabajo realizado deportiva" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Remera Deportiva</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 4 -->
+                <div class="gallery-item" data-category="remeras" data-title="Estampado Textil DTF">
+                    <img src="https://i.postimg.cc/p5KbKP5R/Whats-App-Image-2026-07-18-at-6-57-23-PM-(2).jpg" alt="Trabajo realizado DTF" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Estampado Textil DTF</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 5 -->
+                <div class="gallery-item" data-category="tazas" data-title="Taza Sublimada Personalizada">
+                    <img src="https://i.postimg.cc/fVzn0nzy/Whats-App-Image-2026-07-18-at-6-57-23-PM-(1).jpg" alt="Trabajo realizado tazas" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Taza Sublimada</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 6 -->
+                <div class="gallery-item" data-category="remeras" data-title="Remera Negra con Logo">
+                    <img src="https://i.postimg.cc/R6njzvRH/Whats-App-Image-2026-07-18-at-6-57-21-PM.jpg" alt="Trabajo realizado remera logo" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Remera con Logo</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 7 -->
+                <div class="gallery-item" data-category="gorras" data-title="Gorra Trucker Personalizada">
+                    <img src="https://i.postimg.cc/8sMqKPcq/Whats-App-Image-2026-07-18-at-8-38-29-PM.jpg" alt="Trabajo realizado gorra" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Gorra Trucker</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 8 -->
+                <div class="gallery-item" data-category="remeras" data-title="Conjunto y Estampado">
+                    <img src="https://i.postimg.cc/30N9H1YM/Whats-App-Image-2026-07-23-at-9-33-56-PM.jpg" alt="Trabajo realizado conjunto" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Conjunto y Estampado</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 9 -->
+                <div class="gallery-item" data-category="remeras" data-title="Remeras para Evento">
+                    <img src="https://i.postimg.cc/kBVw1TTK/Whats-App-Image-2026-07-23-at-9-33-55-PM-(1).jpg" alt="Trabajo realizado evento" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Remeras para Evento</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 10 -->
+                <div class="gallery-item" data-category="tazas" data-title="Taza de Regalo">
+                    <img src="https://i.postimg.cc/PprQmyLG/Whats-App-Image-2026-07-23-at-9-33-55-PM.jpg" alt="Trabajo realizado regalo" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Taza de Regalo</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 11 -->
+                <div class="gallery-item" data-category="remeras" data-title="Camiseta con Número">
+                    <img src="https://i.postimg.cc/8sYm6hTk/Whats-App-Image-2026-07-23-at-9-33-54-PM-(1).jpg" alt="Trabajo realizado dorsal" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Camiseta con Número</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 12 -->
+                <div class="gallery-item" data-category="remeras" data-title="Diseño en Alta Definición">
+                    <img src="https://i.postimg.cc/DW5qyGC2/Whats-App-Image-2026-07-23-at-9-33-54-PM.jpg" alt="Trabajo realizado HD" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Diseño en Alta Definición</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 13 -->
+                <div class="gallery-item" data-category="remeras" data-title="Remera Personalizada Blanco">
+                    <img src="https://i.postimg.cc/Lq417XmD/Whats-App-Image-2026-07-23-at-9-33-53-PM.jpg" alt="Trabajo realizado remera blanca" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Remera Personalizada</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 14 -->
+                <div class="gallery-item" data-category="gorras" data-title="Gorra y Accesorios">
+                    <img src="https://i.postimg.cc/jLVJTvs5/Whats-App-Image-2026-07-23-at-9-33-52-PM.jpg" alt="Trabajo realizado gorra accesorio" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Gorra y Accesorios</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 15 (Dúo Malvinas) -->
+                <div class="gallery-item" data-title="Dúo Remeras 3 Estrellas y Malvinas">
+                    <img src="https://i.postimg.cc/jD1TTw64/foto5.jpg" alt="Remeras estampadas blanca y negra estrellas Malvinas" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Edición Malvinas</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 16 (Camperas / Remeras en bolsa) -->
+                <div class="gallery-item" data-title="Indumentaria Deportiva y Conjuntos">
+                    <img src="https://i.postimg.cc/gx7ppXy8/foto6.jpg" alt="Indumentaria deportiva y paquetes" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Indumentaria Deportiva</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 17 (Gorra Negra) -->
+                <div class="gallery-item" data-title="Gorra Negra Estampada">
+                    <img src="https://i.postimg.cc/RWhm2QtX/foto7.jpg" alt="Gorra negra personalizada" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Gorra Personalizada</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+
+                <!-- Foto 18 (Colección de Gorras) -->
+                <div class="gallery-item" data-title="Colección de Gorras Trucker">
+                    <img src="https://i.postimg.cc/SnP442LW/foto8.jpg" alt="Colección de gorras personalizadas" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Gorras por Mayor</h4>
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Clic para ampliar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= LIGHTBOX MODAL ================= -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+            <div class="lightbox-img-wrap">
+                <img src="" id="lightboxImg" alt="Detalle del trabajo">
+            </div>
+            <div class="lightbox-details">
+                <div>
+                    <h3 id="lightboxTitle">Título del Trabajo</h3>
+                    <p>¿Te gustó este modelo? Consultanos para hacerlo con tu diseño.</p>
+                </div>
+                <a href="#" id="lightboxWABtn" target="_blank" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Quiero uno igual
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= BENEFICIOS ================= -->
+    <section class="section-padding" style="background: #f8fafc;" id="beneficios">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-tag"><i class="fa-solid fa-star"></i> ¿Por qué Uniforma.2?</span>
+                <h2 class="section-title">La diferencia está en los detalles</h2>
+                <p class="section-subtitle">Cuidamos cada prenda como si fuera para nosotros mismos.</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fa-solid fa-paintbrush"></i>
+                    </div>
+                    <h3>Diseños 100% Únicos</h3>
+                    <p>No usamos plantillas aburridas. Adaptamos tu logo, foto o idea para que se luzca a la perfección en el producto que elijas.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3>Máxima Durabilidad</h3>
+                    <p>Tintas originales y vinilos de primera línea que resisten infinidad de lavados sin cuartearse ni perder el color.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <h3>Atención Personalizada</h3>
+                    <p>Hablás directamente con nosotros. Te asesoramos en talles, telas y tamaños de estampa para que tu pedido salga perfecto.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fa-solid fa-tag"></i>
+                    </div>
+                    <h3>Precios por Mayor</h3>
+                    <p>Descuentos especiales para egresados, empresas, clubes de fútbol, torneos de pádel y revendedores.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= MÉTODOS DE PAGO Y ENVÍOS ================= -->
+    <section class="section-padding payments-section" id="pagos">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-tag"><i class="fa-solid fa-credit-card"></i> Medios de Pago</span>
+                <h2 class="section-title">Comprá fácil y seguro</h2>
+                <p class="section-subtitle">Elegí la forma de pago que más cómoda te resulte.</p>
+            </div>
+
+            <div class="payments-grid">
+                <div class="payment-box">
+                    <i class="fa-solid fa-money-bill-wave"></i>
+                    <h3>Efectivo</h3>
+                    <p>Aboná en mano al momento de retirar tu pedido.</p>
+                </div>
+
+                <div class="payment-box">
+                    <i class="fa-solid fa-building-columns"></i>
+                    <h3>Transferencia Bancaria</h3>
+                    <p>Transferencia inmediata con comprobante por WhatsApp.</p>
+                </div>
+
+                <div class="payment-box">
+                    <i class="fa-solid fa-wallet"></i>
+                    <h3>Mercado Pago</h3>
+                    <p>Pagá con tarjeta de débito, crédito o saldo en cuenta.</p>
+                </div>
+
+                <div class="payment-box">
+                    <i class="fa-solid fa-truck"></i>
+                    <h3>Envíos Coordinados</h3>
+                    <p>Entrega acordada en punto de retiro o despacho seguro.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PREGUNTAS FRECUENTES (FAQ) ================= -->
+    <section class="section-padding faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-tag"><i class="fa-solid fa-circle-question"></i> Dudas Habituales</span>
+                <h2 class="section-title">Preguntas Frecuentes</h2>
+                <p class="section-subtitle">Todo lo que necesitás saber antes de realizar tu encargo.</p>
+            </div>
+
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Hay una cantidad mínima de compra?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>¡No! Hacemos desde <strong>1 sola unidad</strong> (ideal para regalos personales) hasta pedidos por mayor de decenas o cientos de prendas para clubes, empresas y egresados.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿En qué formato debo enviar mi imagen o logo?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Podés enviarnos tus fotos o logos en <strong>PNG (con fondo transparente), JPG en buena resolución, PDF o vectores (AI/Corel)</strong>. Si no tenés una imagen de buena calidad, nosotros te ayudamos a mejorarla o adaptarla.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Cuánto tiempo demora la producción de un pedido?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>El tiempo habitual de confección y estampado es de <strong>48 a 72 horas hábiles</strong> una vez aprobado el diseño digital. Para pedidos mayoristas o equipos completos, coordinamos la fecha exacta con anticipación.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Hacen envíos a otras ciudades o provincias?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, coordinamos envíos a través de empresas de transporte o correo según la localidad del cliente. También podés retirar tu pedido en nuestro punto de entrega acordado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Uniforma<span>.2</span></h3>
+                    <p>Especialistas en indumentaria personalizada, remeras de algodón, camisetas para equipos deportivos, tazas sublimadas y gorras con estilo propio.</p>
+                    <div class="footer-socials">
+                        <a href="https://instagram.com/uniforma.2" target="_blank" class="social-link" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/5493447453200" target="_blank" class="social-link" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Catálogo</h4>
+                    <ul class="footer-links">
+                        <li><a href="#remeras">Remeras Algodón</a></li>
+                        <li><a href="#deportivas">Remeras Deportivas</a></li>
+                        <li><a href="#tazas">Tazas de Cerámica</a></li>
+                        <li><a href="#gorras">Gorras Trucker</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#cotizador">Cotizador</a></li>
+                        <li><a href="#proceso">Cómo Pedir</a></li>
+                        <li><a href="#trabajos">Galería</a></li>
+                        <li><a href="#faq">Preguntas</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact" style="list-style: none;">
+                        <li>
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <div>
+                                <strong>WhatsApp:</strong><br>
+                                +54 9 3447 45 3200
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-brands fa-instagram"></i>
+                            <div>
+                                <strong>Instagram:</strong><br>
+                                @uniforma.2
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <strong>Entregas:</strong><br>
+                                Envíos y retiros acordados
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Uniforma.2 — Todos los derechos reservados. Diseñado para potenciar tu marca y estilo.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= BOTÓN FLOTANTE WHATSAPP ================= -->
+    <div class="whatsapp-float-wrap">
+        <a href="https://wa.me/5493447453200?text=Hola%20Uniforma.2!%20Vi%20su%20página%20web%20y%20quiero%20hacer%20una%20consulta." target="_blank" class="whatsapp-tooltip">
+            <span>¡Hola!</span> ¿Buscás presupuesto? 💬
+        </a>
+        <a href="https://wa.me/5493447453200?text=Hola%20Uniforma.2!%20Vi%20su%20página%20web%20y%20quiero%20hacer%20una%20consulta." target="_blank" class="whatsapp-btn" aria-label="Escribir por WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+        // --- 1. Menú Hamburguesa Móvil ---
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('open');
+            const icon = menuToggle.querySelector('i');
+            if (navMenu.classList.contains('open')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            } else {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // Cerrar menú al hacer clic en un enlace
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('open');
+                const icon = menuToggle.querySelector('i');
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            });
+        });
+
+        // --- 2. Cotizador Interactivo a WhatsApp ---
+        const btnCotizarWA = document.getElementById('btnCotizarWA');
+        const prodSelect = document.getElementById('prodSelect');
+        const cantSelect = document.getElementById('cantSelect');
+        const tipoEstampado = document.getElementById('tipoEstampado');
+        const detalleInput = document.getElementById('detalleInput');
+
+        btnCotizarWA.addEventListener('click', () => {
+            const producto = prodSelect.value;
+            const cantidad = cantSelect.value;
+            const estampado = tipoEstampado.value;
+            const detalle = detalleInput.value.trim() || 'Sin detalle adicional';
+
+            const mensaje = `Hola Uniforma.2! 👋\nQuiero pedir un presupuesto desde la página web:\n\n` +
+                            `📌 *Producto:* ${producto}\n` +
+                            `🔢 *Cantidad:* ${cantidad}\n` +
+                            `🎨 *Diseño/Estampa:* ${estampado}\n` +
+                            `📝 *Detalles:* ${detalle}\n\n` +
+                            `¿Me podrían indicar precio y tiempo de entrega? ¡Gracias!`;
+
+            const urlWA = `https://wa.me/5493447453200?text=${encodeURIComponent(mensaje)}`;
+            window.open(urlWA, '_blank');
+        });
+
+        // --- 3. Galería y Lightbox Modal de Imágenes ---
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        const lightboxModal = document.getElementById('lightboxModal');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxTitle = document.getElementById('lightboxTitle');
+        const lightboxClose = document.getElementById('lightboxClose');
+        const lightboxWABtn = document.getElementById('lightboxWABtn');
+
+        galleryItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const img = item.querySelector('img');
+                const title = item.getAttribute('data-title') || 'Trabajo Personalizado';
+                
+                lightboxImg.src = img.src;
+                lightboxTitle.textContent = title;
+
+                const msgWA = `Hola Uniforma.2! Vi este trabajo en la galería de su web ("${title}") y quiero consultar para hacer uno parecido.`;
+                lightboxWABtn.href = `https://wa.me/5493447453200?text=${encodeURIComponent(msgWA)}`;
+
+                lightboxModal.classList.add('show');
+            });
+        });
+
+        lightboxClose.addEventListener('click', () => {
+            lightboxModal.classList.remove('show');
+        });
+
+        lightboxModal.addEventListener('click', (e) => {
+            if (e.target === lightboxModal) {
+                lightboxModal.classList.remove('show');
+            }
+        });
+
+        // --- 5. Acordeón de FAQ ---
+        const faqItems = document.querySelectorAll('.faq-item');
+
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                faqItems.forEach(f => f.classList.remove('active'));
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
